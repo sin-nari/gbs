@@ -463,7 +463,6 @@ td.tm{white-space:nowrap;font-variant-numeric:tabular-nums}
     <div class="brand"><b>2027-1</b> 권역형(광명·부천·시흥) 공동교육과정</div>
     <div class="nav-links">
       <a href="#glance">개설 강좌</a>
-      <a href="#week">요일별 보기</a>
       <a href="#apply">수강신청</a>
       <a href="#credit">이수 기준</a>
       <a href="#record">성적·학생부</a>
@@ -515,15 +514,6 @@ td.tm{white-space:nowrap;font-variant-numeric:tabular-nums}
   </div>
 </section>
 
-<section id="week" class="calsec">
-  <div class="wrap">
-    <div class="shead"><h2>요일별 보기</h2><span class="tag t-s3">평일 저녁</span></div>
-    <p class="sdesc">위에서 고른 <b>학년·지역</b>에 맞는 강좌를 요일별로 모았습니다. 월·수처럼 두 요일에 수업하는 강좌는 두 칸에 모두 나옵니다. 학교 일정·학원 시간과 겹치지 않는지 확인하세요.</p>
-    <div class="legend"><span><i class="lg" style="background:var(--s2)"></i>부천</span><span><i class="lg" style="background:var(--s1)"></i>광명</span><span><i class="lg" style="background:var(--s3)"></i>시흥</span></div>
-    <div class="week" id="wgrid"></div>
-  </div>
-</section>
-
 <section id="apply">
   <div class="wrap">
     <div class="shead"><h2>수강신청</h2><span class="tag t-s3">선착순</span></div>
@@ -565,7 +555,7 @@ td.tm{white-space:nowrap;font-variant-numeric:tabular-nums}
         <h3>수업 방식</h3>
         <ul class="list">
           <li><b>53강좌 모두</b> 온라인 플랫폼을 이용한 <b>실시간 쌍방향 원격 수업</b>입니다. 카메라와 마이크가 있는 기기가 필요합니다.</li>
-          <li>일과시간 외 <b>평일 저녁</b>에 수업합니다. 요일과 시간은 강좌마다 다르니 <a href="#week">요일별 보기</a>에서 확인하세요.</li>
+          <li>일과시간 외 <b>평일 저녁</b>에 수업합니다. 요일과 시간은 강좌마다 다르니 <a href="#glance">개설 강좌</a> 표에서 확인하세요.</li>
           <li>수업 시작 시간은 해당 과목 교사 및 개설교 학교 상황에 따라 바뀔 수 있습니다. (변경 시 개설교에서 수업 시작 전 공지)</li>
           <li>예정된 요일 외에 참여 학생 학교들의 학사일정으로 인해 다른 요일의 수업이 있을 수 있습니다.</li>
         </ul>
@@ -655,7 +645,7 @@ function render(){
   const tb=document.getElementById("gbody");
   tb.innerHTML=V.length?V.map(c=>{const no=L.indexOf(c)+1;return '<tr class="'+(c.g.length>1?"both":"")+'"><td class="num">'+(GR==="all"?c.i0:no)+'</td><td><span class="rg rg-'+c.rg+'">'+c.rg+'</span></td><td class="tg">'+gtxt(c)+'</td><td><b>'+esc(c.n)+'</b></td><td class="num">'+c.c+'</td><td class="info">'+info(c)+'</td><td>'+esc(c.s)+'</td><td class="tm">'+esc(c.d.join("·"))+' '+esc(c.t)+(c.note?'<span class="split">'+esc(c.note)+'</span>':'')+'</td><td class="num">'+c.cap+'</td><td class="num rem'+(c.rem<=3?" low":"")+'"><b>'+c.rem+'</b></td></tr>';}).join(""):'<tr><td colspan="10" class="empty">조건에 맞는 강좌가 없습니다.</td></tr>';
   const W=["월","화","수","목","금"];
-  document.getElementById("wgrid").innerHTML=W.map(d=>{const a=V.filter(c=>c.d.includes(d)).sort((x,y)=>x.t.localeCompare(y.t)||ORD[x.rg]-ORD[y.rg]);
+  if(0)document.getElementById("wgrid").innerHTML=W.map(d=>{const a=V.filter(c=>c.d.includes(d)).sort((x,y)=>x.t.localeCompare(y.t)||ORD[x.rg]-ORD[y.rg]);
     return '<div class="wday"><h3>'+d+'요일<span>'+a.length+'강좌</span></h3>'+(a.length?a.map(c=>'<div class="wc c-'+c.rg+'"><b>'+esc(c.n)+'</b><span>'+esc(c.t)+' · '+c.rg+' '+esc(c.s)+'</span><span>'+gtxt(c)+' · '+c.c+'학점 · 잔여 '+c.rem+'석</span></div>').join(""):'<span class="wnone">수업 없음</span>')+'</div>';}).join("");
 }
 C.slice().sort((a,b)=>ORD[a.rg]-ORD[b.rg]||a.i-b.i).forEach((c,k)=>c.i0=k+1);
