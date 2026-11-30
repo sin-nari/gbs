@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="description" content="2027학년도 1학기 권역형(광명·부천·시흥) 온라인 공동교육과정 개설 강좌, 학년별 신청 가능 과목, 수강신청 방법 안내">
+<meta name="theme-color" content="#0F3433">
+<title>2027-1 권역형 공동교육과정</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* Layout: navy hero with a 3-step season path, then paper sections in one 980px column (배움:성장 사이트 체계를 따름) */
+:root{
+  --ink:#141A24; --navy:#131C31; --navy-2:#202C46; --navy-3:#2A3852;
+  --paper:#F7F6F2; --card:#FFFFFF; --line:#E2DFD6; --muted:#5F6672; --dim:#8D939D;
+  --on-navy:#FFFFFF; --on-navy-2:rgba(255,255,255,.72); --on-navy-3:rgba(255,255,255,.5); --navy-line:rgba(255,255,255,.18);
+  --s1:#7FB13A; --s1-lt:#E6F0DA; --s1-dk:#4C7420; --s1-on:#8FC44A;
+  --s2:#4A93D8; --s2-lt:#DFEAF7; --s2-dk:#255E9E; --s2-on:#5FA8E8;
+  --s3:#DE8843; --s3-lt:#F8E5D5; --s3-dk:#9E5620; --s3-on:#EE9A55;
+  --warn-lt:#FFF4E0; --warn-dk:#8A5A00; --pick:#131C31;
+  --sans:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  --serif:"Gowun Batang","Noto Serif KR",Georgia,serif;
+  --r:14px;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --ink:#E8EAEE; --navy:#0C1222; --navy-2:#18223A; --navy-3:#22304C;
+  --paper:#11172A; --card:#1A2238; --line:#2C3650; --muted:#A3AAB7; --dim:#7D8594;
+  --s1-lt:#24331A; --s1-dk:#A9D573; --s2-lt:#1A2C45; --s2-dk:#8EC0F0; --s3-lt:#3A2818; --s3-dk:#F3B27C;
+  --warn-lt:#3A2F14; --warn-dk:#F0C870; --pick:#2F6FB5; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --ink:#E8EAEE; --navy:#0C1222; --navy-2:#18223A; --navy-3:#22304C;
+  --paper:#11172A; --card:#1A2238; --line:#2C3650; --muted:#A3AAB7; --dim:#7D8594;
+  --s1-lt:#24331A; --s1-dk:#A9D573; --s2-lt:#1A2C45; --s2-dk:#8EC0F0; --s3-lt:#3A2818; --s3-dk:#F3B27C;
+  --warn-lt:#3A2F14; --warn-dk:#F0C870; --pick:#2F6FB5; color-scheme:dark}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;word-break:keep-all;overflow-wrap:anywhere}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:70;background:var(--navy)}
+.wrap{width:100%;max-width:1012px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{text-wrap:balance;margin:0}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--s2-on);outline-offset:2px;border-radius:4px}
+
+/* nav */
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:60;background:var(--navy);border-bottom:1px solid var(--navy-line)}
+.nav-in{display:flex;align-items:center;gap:20px;height:56px}
+.brand{font-size:14px;font-weight:700;color:var(--on-navy);white-space:nowrap}
+.brand b{color:var(--s2-on)}
+.nav-links{display:flex;gap:18px;margin-left:auto;overflow-x:auto;scrollbar-width:none;min-width:0}
+.nav-links::-webkit-scrollbar{display:none}
+.nav-links a{color:var(--on-navy-2);text-decoration:none;font-size:14px;white-space:nowrap;padding:4px 0;border-bottom:2px solid transparent}
+.nav-links a:hover{color:var(--on-navy);border-bottom-color:var(--s2-on)}
+@media (max-width:560px){.brand{display:none}.nav-links{margin-left:0}}
+
+/* hero */
+header{background:var(--navy);color:var(--on-navy);padding-block:52px 56px}
+.wordmark{display:flex;align-items:center;gap:12px;font-size:14px;font-weight:700;letter-spacing:.04em;color:var(--on-navy-2);margin-bottom:22px}
+.wordmark .wm-line{display:block;height:1px;flex:0 0 56px;background:var(--navy-line)}
+h1{font-family:var(--serif);font-size:clamp(30px,5.4vw,50px);line-height:1.28;font-weight:700;letter-spacing:-.01em}
+h1 .b{color:var(--s2-on)}
+.tagline{margin-top:16px;font-size:clamp(15px,2.2vw,18px);color:var(--on-navy-2);max-width:40em}
+.meta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.pill{border:1px solid var(--navy-line);border-radius:999px;padding:6px 15px;font-size:14px;color:var(--on-navy)}
+.pill b{color:var(--s2-on);font-weight:700}
+.apply-band{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px;margin-top:20px;padding:14px 20px;max-width:680px;border:2px solid var(--s3-on);border-radius:14px;background:rgba(238,154,85,.14);color:var(--on-navy);text-decoration:none}
+.apply-band:hover{background:rgba(238,154,85,.24)}
+.ab-lbl{width:100%;font-size:13px;font-weight:800;color:var(--s3-on);letter-spacing:.03em}
+.ab-dt{font-size:clamp(18px,4.8vw,25px);font-weight:900;font-variant-numeric:tabular-nums;line-height:1.3}
+.ab-dt .nw{white-space:nowrap}
+.ab-go{margin-left:auto;font-size:14px;font-weight:700;color:var(--s3-on);white-space:nowrap}
+
+.path{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px;position:relative}
+.path::before{content:"";position:absolute;left:8%;right:8%;top:23px;height:2px;background:linear-gradient(90deg,var(--s2-on),var(--s3-on),var(--s1-on));opacity:.55}
+.step{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px}
+.dot{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:15px;color:var(--navy);background:var(--c)}
+.scard{width:100%;border:1px solid var(--navy-line);border-radius:var(--r);padding:20px 16px;background:var(--navy-2);display:flex;flex-direction:column;gap:6px;flex:1}
+.scard .nm{font-size:19px;font-weight:700;color:var(--c)}
+.scard .when{font-size:15px;font-weight:700;color:var(--on-navy)}
+.scard .how{font-size:14px;color:var(--on-navy-2);line-height:1.6}
+@media (max-width:700px){
+  .path{grid-template-columns:1fr;gap:12px}
+  .path::before{left:23px;right:auto;top:24px;bottom:24px;width:2px;height:auto;background:linear-gradient(180deg,var(--s2-on),var(--s3-on),var(--s1-on))}
+  .step{flex-direction:row;align-items:stretch;text-align:left;gap:14px}
+  .dot{flex:0 0 48px}
+}
+
+/* sections */
+section{padding-block:56px}
+section+section{border-top:1px solid var(--line)}
+.shead{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:8px}
+h2{font-size:clamp(23px,3.4vw,30px);font-weight:700;letter-spacing:-.02em}
+.sdesc{color:var(--muted);font-size:15.5px;margin-bottom:26px;max-width:46em}
+.tag{font-size:12px;font-weight:700;letter-spacing:.08em;padding:4px 10px;border-radius:5px}
+.t-s1{background:var(--s1-lt);color:var(--s1-dk)} .t-s2{background:var(--s2-lt);color:var(--s2-dk)} .t-s3{background:var(--s3-lt);color:var(--s3-dk)}
+.notice{display:flex;gap:10px;align-items:flex-start;background:var(--warn-lt);color:var(--warn-dk);border-radius:10px;padding:12px 16px;font-size:14.5px;line-height:1.6;margin-bottom:24px}
+.notice b{font-weight:700}
+.soon{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px 18px;align-items:start;background:var(--card);border:2px dashed var(--s2);border-radius:14px;padding:18px 20px;margin:0 0 24px}
+.soon .tagx{justify-self:start;display:inline-block;background:var(--s2-lt);color:var(--s2-dk);font-weight:700;font-size:13px;border-radius:999px;padding:4px 10px;white-space:nowrap}
+.soon h3{font-size:19px;margin:0 0 4px;text-wrap:balance}
+.soon h3 small{font-size:14px;font-weight:500;color:var(--muted)}
+.soon ul{margin:6px 0 0;padding-left:18px;line-height:1.7;font-size:14.5px}
+.soon p{margin:8px 0 0;font-size:13.5px;color:var(--muted)}
+@media (max-width:560px){.soon{grid-template-columns:1fr}}
+.qrbox{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:22px 0 26px}
+.lk{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin-top:10px}
+.lku{font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.cp{font:inherit;font-size:12.5px;font-weight:700;border:1px solid var(--line);background:transparent;color:inherit;border-radius:999px;padding:4px 10px;cursor:pointer}
+.cp.ok{border-color:#3d8b3d;color:#3d8b3d}
+.qrc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 18px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px}
+.qrc .lk{justify-content:center}
+.qrc img{width:140px;height:140px;border-radius:8px;background:#fff;padding:4px;border:1px solid var(--line)}
+.qrc h3{margin:0 0 6px;font-size:18px}
+.qrc p{margin:0 0 10px;font-size:14px;color:var(--muted);line-height:1.55}
+.qrc a.go{display:inline-block;background:var(--pick);color:#fff;text-decoration:none;font-weight:700;font-size:14.5px;border-radius:999px;padding:8px 16px}
+.qrnote{grid-column:1/-1;font-size:13.5px;color:var(--muted);margin:-6px 0 0}
+@media (max-width:820px){.qrbox{grid-template-columns:1fr}.qrc{display:grid;grid-template-columns:104px minmax(0,1fr);text-align:left;align-items:center}.qrc .lk{justify-content:flex-start}.qrc img{width:104px;height:104px}}
+.qralert{grid-column:1/-1;background:var(--card);border:2px solid #C0392B;border-left-width:8px;border-radius:12px;padding:14px 18px;font-size:15px;line-height:1.6}
+.qralert b{color:#C0392B}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .qralert b{color:#FF8A7A}}
+:root[data-theme="dark"] .qralert b{color:#FF8A7A}
+
+/* filters */
+.toolbar{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;margin-bottom:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:inherit;font-size:14px;font-weight:500;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 15px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--navy);color:var(--on-navy);border-color:var(--navy)}
+:root[data-theme="dark"] .chip[aria-pressed="true"]{background:var(--s2);border-color:var(--s2)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .chip[aria-pressed="true"]{background:var(--s2);border-color:var(--s2)}}
+.chip .n{font-variant-numeric:tabular-nums;opacity:.7;margin-left:4px}
+.view{display:flex;border:1px solid var(--line);border-radius:9px;overflow:hidden}
+.view button{font:inherit;font-size:14px;border:0;background:var(--card);color:var(--muted);padding:7px 14px;cursor:pointer}
+.view button[aria-pressed="true"]{background:var(--s2-lt);color:var(--s2-dk);font-weight:700}
+
+/* course cards */
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (max-width:760px){.grid{grid-template-columns:1fr}}
+.course{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.c-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.c-school{font-size:13.5px;color:var(--muted);font-weight:500}
+.c-name{font-size:21px;font-weight:700;letter-spacing:-.01em;line-height:1.35;margin-top:2px}
+.gsel{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0}
+.gsel .gl{font-size:14px;font-weight:700;margin-right:2px}
+.gsel button{font:inherit;font-size:14.5px;font-weight:700;border:1.5px solid var(--line);background:var(--card);color:inherit;border-radius:999px;padding:7px 16px;cursor:pointer}
+.gsel button[aria-pressed="true"]{background:var(--pick);border-color:var(--pick);color:#fff}
+.gsel .gn{font-size:13px;color:var(--muted)}
+.c-credit{flex:0 0 auto;text-align:right;line-height:1.1}
+.c-credit b{display:block;font-size:26px;font-weight:900;font-variant-numeric:tabular-nums}
+.c-credit span{font-size:12.5px;color:var(--muted)}
+.badges{display:flex;flex-wrap:wrap;gap:6px}
+.badge{font-size:12.5px;font-weight:700;padding:3px 9px;border-radius:5px;background:var(--paper);color:var(--muted);border:1px solid var(--line)}
+.b-on{background:var(--s2-lt);color:var(--s2-dk);border-color:transparent}
+.b-off{background:var(--s3-lt);color:var(--s3-dk);border-color:transparent}
+.b-p{background:var(--s1-lt);color:var(--s1-dk);border-color:transparent}
+.b-pend{background:var(--warn-lt);color:var(--warn-dk);border-color:var(--warn-dk);border-style:dashed}
+.b-g{background:var(--pick);color:#fff;border-color:var(--pick);font-weight:700}
+td.grd{white-space:nowrap;font-weight:700}
+.course.pend{border-style:dashed;border-color:var(--warn-dk)}
+.sched{display:flex;flex-direction:column;gap:8px}
+.row{display:grid;grid-template-columns:88px minmax(0,1fr);gap:10px;font-size:14.5px;line-height:1.55;padding-top:8px;border-top:1px dashed var(--line)}
+.row .k{font-weight:700;font-size:13px;padding-top:1px}
+.row .k.pre{color:var(--s2-dk)} .row .k.vac{color:var(--s3-dk)}
+.row .d{font-weight:700;font-variant-numeric:tabular-nums}
+.row .t{color:var(--muted)}
+.row .none{color:var(--dim)}
+.calbtn{font:inherit;font-size:13px;font-weight:700;color:var(--s2-dk);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+details.about{border-top:1px dashed var(--line);padding-top:8px}
+details.about summary{cursor:pointer;font-size:13.5px;font-weight:700;color:var(--s2-dk);list-style:none;display:flex;align-items:center;gap:6px}
+details.about summary::-webkit-details-marker{display:none}
+details.about summary::before{content:"+";font-weight:900;width:14px;text-align:center}
+details.about[open] summary::before{content:"−"}
+details.about p{font-size:14px;line-height:1.7;color:var(--muted);margin-top:8px}
+details.about p b{color:var(--ink);margin-right:4px}
+details.about .muted{color:var(--dim)}
+.c-foot{display:flex;justify-content:space-between;gap:10px;font-size:13.5px;color:var(--muted);margin-top:auto;padding-top:10px;border-top:1px solid var(--line)}
+.c-foot b{color:var(--ink);font-weight:700}
+.chkbox{font-size:13px;line-height:1.5;color:var(--warn-dk);background:var(--warn-lt);border-left:3px solid var(--warn-dk);border-radius:6px;padding:6px 10px}
+.chkbox b{font-weight:800}
+table.glance tr.chkrow td{background:var(--warn-lt)}
+table.glance td.wt span.chk{color:var(--warn-dk);font-weight:700}
+.slot.chk{outline:2px dashed var(--warn-dk);outline-offset:1px}
+.slot.chk::after{content:" [확인 중]";font-weight:800}
+.check{font-size:12.5px;color:var(--warn-dk);background:var(--warn-lt);border-radius:5px;padding:1px 7px;margin-left:4px;white-space:nowrap}
+
+/* table view */
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:860px;font-size:14px}
+th,td{padding:11px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--muted);font-weight:700;background:var(--paper);white-space:nowrap}
+td.num{text-align:center;font-variant-numeric:tabular-nums}
+tr:last-child td{border-bottom:0}
+.empty{padding:30px;text-align:center;color:var(--muted);background:var(--card);border:1px dashed var(--line);border-radius:var(--r)}
+
+/* glance */
+.sum{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:18px}
+@media (max-width:860px){.sum{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.sum{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.sbox{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:2px;min-width:0}
+.sbox .k{font-size:12.5px;font-weight:700;color:var(--muted);letter-spacing:.04em}
+.sbox b{font-size:18px;font-weight:900;font-variant-numeric:tabular-nums;line-height:1.35}
+.sbox .s{font-size:12.5px;color:var(--dim)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;color:var(--muted);margin-bottom:10px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.lg{display:inline-block;width:18px;height:10px;border-radius:3px}
+.lg.pre,.seg.pre{background:var(--s2)}
+.lg.vac,.seg.vac{background:var(--s3)}
+.lg.mix,.seg.mix{background:repeating-linear-gradient(135deg,var(--s2) 0 6px,var(--s3) 6px 12px);opacity:.75}
+.lg.hol{background:var(--line)}
+table.glance{min-width:960px}
+table.glance td.pd{white-space:nowrap;font-size:13.5px}
+table.glance td.wt{min-width:260px;font-size:13.5px;line-height:1.5}
+table.glance td.wt span{display:block}
+table.glance td.wt span+span{color:var(--muted)}
+table.glance td{vertical-align:middle;word-break:keep-all}
+table.glance .sch{white-space:nowrap;color:var(--muted)}
+table.glance td.info span{display:block;font-size:12.5px;line-height:1.45;white-space:nowrap;color:var(--muted)}
+table.glance td.info span:first-child{font-size:13.5px;font-weight:700;color:var(--ink)}
+table.glance td.info .ip{color:var(--s1-dk);font-weight:700}
+table.glance .tch{font-size:13px;color:var(--muted);white-space:nowrap}
+table.glance .badge{white-space:nowrap}
+table.glance td.num b{display:block;font-size:15px}
+table.glance .split{display:block;font-size:11.5px;color:var(--dim);white-space:nowrap}
+table.glance tr.pend td{background:var(--warn-lt)}
+th.gcol,td.gcol{width:260px;min-width:260px}
+.axis{position:relative;height:18px}
+.axis span{position:absolute;transform:translateX(-50%);font-size:11.5px;font-weight:500;white-space:nowrap;font-variant-numeric:tabular-nums}
+.axis span:first-child{transform:none}
+.axis span:last-child{transform:translateX(-100%)}
+.gbar{position:relative;height:16px;border-radius:4px;background:var(--paper);border:1px solid var(--line)}
+.gbar i{position:absolute;top:0;bottom:0}
+.gbar .seg{border-radius:3px;top:1px;bottom:1px}
+.gbar .hol{background:var(--line)}
+.gnote{font-size:13px;color:var(--muted);margin-top:10px}
+
+/* calendar v2 */
+.cta{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--s2-on);color:var(--navy);font-weight:900;font-size:16px;text-decoration:none;padding:12px 20px;border-radius:999px}
+.cta:hover{filter:brightness(1.06)}
+.calsec{background:var(--card)}
+.howto{margin:0 0 18px;padding-left:22px;display:grid;gap:4px;font-size:15px;color:var(--muted)}
+.howto b{color:var(--ink)}
+#faq .a .src{display:block;margin-top:8px;font-size:12.5px;color:var(--dim)}
+#faq .a .note{display:block;margin-top:8px;font-weight:700;color:var(--ink)}
+.clash-t{color:#C0392B!important}
+.pick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-bottom:14px}
+@media (max-width:700px){.pick{grid-template-columns:1fr}}
+.pgrp{min-width:0}
+.pgrp h3{font-size:13px;font-weight:700;color:var(--muted);letter-spacing:.06em;margin-bottom:8px}
+.pbtns{display:flex;flex-wrap:wrap;gap:8px}
+.pb{font:inherit;text-align:left;display:flex;flex-direction:column;gap:1px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);border-radius:12px;padding:8px 12px;cursor:pointer;min-width:0;position:relative}
+.pb b{font-size:15px;font-weight:700;line-height:1.3}
+.pb span{font-size:12.5px;color:var(--muted)}
+.pb:hover{border-color:var(--s2)}
+.pb[aria-pressed="true"]{background:var(--pick);border-color:var(--pick);color:#fff}
+.pb[aria-pressed="true"] span{color:rgba(255,255,255,.85)}
+.pb .lt{position:absolute;top:-8px;right:-6px;width:22px;height:22px;border-radius:50%;background:var(--s1);color:#fff;font-size:12px;font-weight:900;display:none;place-items:center;border:2px solid var(--card)}
+.pb[aria-pressed="true"] .lt{display:grid}
+.pb.pend{border-style:dashed}
+.picked{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+.pc{flex:1 1 280px;border-radius:12px;padding:12px 14px;border-left:6px solid var(--s2);background:var(--paper);display:flex;flex-direction:column;gap:2px;min-width:0}
+.pc .t{font-weight:700;font-size:15.5px}
+.pc .m{font-size:13.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+.pc .m b{color:var(--ink)}
+.pc .ok{color:var(--s1-dk);font-weight:700}
+.pc .warn{color:#B35A0A;font-weight:700}
+.pc.none{border-left-color:var(--line);color:var(--muted);font-size:14px}
+.cal-legend{margin:0 0 10px}
+.lg.band-pre{background:var(--s2)}
+.lg.band-vac{background:var(--s3)}
+.lg.rng{background:repeating-linear-gradient(135deg,var(--dim) 0 3px,transparent 3px 6px);border:1px solid var(--dim)}
+.cal-grid{display:grid;grid-template-columns:64px repeat(5,minmax(0,1fr));gap:5px}
+.cal-grid .hd{font-size:13px;font-weight:700;color:var(--muted);text-align:center;padding:2px 0 4px}
+.cal-grid .wk{font-size:12px;color:var(--dim);display:flex;flex-direction:column;justify-content:center;line-height:1.35;font-variant-numeric:tabular-nums}
+.cal-grid .wk b{font-size:13px;color:var(--ink)}
+.cal-grid .wk i{font-style:normal;font-size:11.5px;font-weight:700}
+.cell{font:inherit;text-align:left;min-height:84px;border-radius:10px;border:1px solid var(--line);background:var(--paper);padding:6px 7px 7px;display:flex;flex-direction:column;gap:4px;cursor:pointer;color:var(--ink);border-top:4px solid var(--band);min-width:0}
+.cell.pre{--band:var(--s2)}
+.cell.vac{--band:var(--s3)}
+.cell:hover{border-color:var(--s2)}
+.cell .dn{font-size:13px;font-weight:700;font-variant-numeric:tabular-nums;color:var(--muted);display:flex;justify-content:space-between;gap:4px}
+.cell .dn em{font-style:normal;font-size:11px;color:var(--dim)}
+.cell.hol{background:transparent;border-style:dashed;cursor:default;--band:var(--line)}
+.cell.sel{outline:3px solid var(--s2);outline-offset:1px}
+.cell.clash{box-shadow:inset 0 0 0 2px #C0392B}
+.slot{display:block;border-radius:6px;padding:3px 6px;font-size:12.5px;line-height:1.3;font-weight:700;color:#fff;background:var(--ca);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.slot small{font-weight:500;opacity:.9}
+.slot.rng{background:repeating-linear-gradient(135deg,var(--ca) 0 5px,transparent 5px 10px);color:var(--ink);border:1.5px solid var(--ca);font-weight:700}
+.cnt{font-size:12px;color:var(--muted)}
+.cnt b{font-size:18px;color:var(--ink);font-variant-numeric:tabular-nums}
+.badge-clash{font-size:11.5px;font-weight:900;color:#C0392B}
+.cal-list{display:none}
+@media (max-width:640px){
+  .cal-grid{display:none}
+  .cal-list{display:flex;flex-direction:column;gap:14px}
+  .lw h4{font-size:13px;color:var(--muted);margin:0 0 6px;font-weight:700}
+  .lrow{font:inherit;width:100%;text-align:left;display:grid;grid-template-columns:64px minmax(0,1fr);gap:10px;align-items:start;padding:9px 10px;border-radius:10px;background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--band);margin-bottom:6px;color:var(--ink);cursor:pointer}
+  .lrow.pre{--band:var(--s2)} .lrow.vac{--band:var(--s3)}
+  .lrow .ld{font-weight:700;font-size:14px;font-variant-numeric:tabular-nums}
+  .lrow .ld em{display:block;font-style:normal;font-size:12px;color:var(--muted);font-weight:500}
+  .lrow .ls{display:flex;flex-direction:column;gap:4px;min-width:0}
+  .lrow.clash{box-shadow:inset 0 0 0 2px #C0392B}
+  .lempty{font-size:14px;color:var(--muted);padding:10px;background:var(--paper);border-radius:10px}
+}
+.dayinfo{margin-top:14px;background:var(--paper);border-radius:12px;padding:14px 16px;font-size:14.5px;color:var(--muted)}
+.dayinfo b{color:var(--ink)}
+.dayinfo ul{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:6px}
+.dayinfo li{display:flex;gap:10px;flex-wrap:wrap;color:var(--ink);font-size:14.5px}
+.dayinfo li span{color:var(--muted);font-variant-numeric:tabular-nums}
+.dayinfo .ph{display:inline-block;font-size:11.5px;font-weight:700;border-radius:4px;padding:1px 6px}
+.dayinfo .ph.pre{background:var(--s2-lt);color:var(--s2-dk)} .dayinfo .ph.vac{background:var(--s3-lt);color:var(--s3-dk)}
+/* apply timeline */
+.tl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:28px}
+@media (max-width:760px){.tl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tl-item{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.tl-item.hot{background:var(--navy);border-color:var(--navy);color:var(--on-navy)}
+.tl-item .lbl{font-size:13px;font-weight:700;color:var(--muted)}
+.tl-item.hot .lbl{color:var(--s2-on)}
+.tl-item .dt{font-size:20px;font-weight:900;font-variant-numeric:tabular-nums;line-height:1.3}
+.tl-item .ds{font-size:14px;color:var(--muted);line-height:1.55}
+.tl-item.hot .ds{color:var(--on-navy-2)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (max-width:760px){.two{grid-template-columns:1fr}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;min-width:0}
+.panel h3{font-size:18px;font-weight:700;margin-bottom:12px}
+.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.list li{position:relative;padding-left:22px;font-size:15px;line-height:1.6}
+.list li::before{content:"";position:absolute;left:4px;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--s2)}
+.list li b{font-weight:700}
+
+/* calculator */
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:16px}
+@media (max-width:760px){.calc{grid-template-columns:1fr}}
+.seg{display:flex;gap:8px;margin-bottom:16px}
+.seg button{flex:1;font:inherit;font-size:15px;font-weight:700;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--s2-lt);border-color:var(--s2);color:var(--s2-dk)}
+label.sl{display:flex;justify-content:space-between;font-size:14.5px;font-weight:500;margin-bottom:8px}
+label.sl b{font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;accent-color:var(--s2)}
+.meter{height:12px;border-radius:999px;background:var(--paper);border:1px solid var(--line);overflow:hidden;margin-top:14px;position:relative}
+.meter i{display:block;height:100%;background:var(--s1);border-radius:999px}
+.meter u{position:absolute;top:-2px;bottom:-2px;width:2px;background:var(--ink)}
+.res{display:flex;flex-direction:column;gap:10px}
+.state{font-size:15px;font-weight:700;padding:10px 14px;border-radius:10px}
+.st-ok{background:var(--s1-lt);color:var(--s1-dk)} .st-warn{background:var(--warn-lt);color:var(--warn-dk)} .st-bad{background:var(--s3-lt);color:var(--s3-dk)}
+.kv{display:flex;justify-content:space-between;font-size:15px;padding:8px 0;border-bottom:1px solid var(--line)}
+.kv b{font-variant-numeric:tabular-nums}
+
+/* rules */
+.rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media (max-width:860px){.rules{grid-template-columns:1fr}}
+.rule{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.rule h3{font-size:17px;font-weight:700}
+.rule p{font-size:14.5px;color:var(--muted);line-height:1.65}
+.rule p b{color:var(--ink)}
+.quote{font-family:var(--serif);font-size:15px;background:var(--paper);border-radius:8px;padding:10px 12px;color:var(--ink)}
+
+/* faq */
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0 20px}
+details+details{margin-top:10px}
+summary{cursor:pointer;list-style:none;padding:16px 0;font-weight:700;font-size:16px;display:flex;gap:12px;align-items:baseline}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"Q";color:var(--s2);font-family:var(--serif);font-weight:700;flex:0 0 auto}
+details[open] summary{border-bottom:1px dashed var(--line)}
+details .a{padding:14px 0 18px 26px;font-size:15px;color:var(--muted);line-height:1.7}
+details .a b{color:var(--ink)}
+
+footer{background:var(--navy);color:var(--on-navy-2);font-size:13.5px;padding-block:32px 40px}
+footer b{color:var(--on-navy)}
+footer p+p{margin-top:6px}
+
+
+.olbox{display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px;background:var(--s2-lt);border:1px solid color-mix(in srgb,var(--s2) 35%,transparent);border-radius:16px;padding:20px 24px;margin:22px 0 18px}
+.ol-l{flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:8px}
+.ol-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.ol-chip{font-size:13.5px;font-weight:700;color:var(--s2-dk);background:var(--card);border:1px solid color-mix(in srgb,var(--s2) 40%,transparent);border-radius:999px;padding:3px 12px}
+.ol-sub{font-size:14px;color:var(--muted);font-weight:500}
+.ol-main{font-size:17px;font-weight:700;line-height:1.55}
+.ol-main a{text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--s2)}
+.ol-note{font-size:13.5px;color:var(--muted)}
+.ol-note a{color:var(--s2-dk)}
+.ol-btn{flex:0 0 auto;display:inline-flex;align-items:center;gap:8px;background:var(--pick);color:#fff;text-decoration:none;font-weight:700;font-size:16px;border-radius:12px;padding:14px 22px}
+.ol-btn:hover{filter:brightness(1.12)}
+@media (max-width:560px){.ol-btn{width:100%;justify-content:center}}
+
+.yr{display:flex;align-items:baseline;gap:2px;margin:0 0 10px;color:var(--s2-on);font-weight:900;line-height:1;font-variant-numeric:tabular-nums}
+.yr .yn{font-size:clamp(56px,11vw,104px);letter-spacing:-.02em}
+.yr .ys{font-size:clamp(44px,8vw,80px);margin:0 4px}
+.yr .yl{font-size:clamp(20px,3.4vw,30px);font-weight:700;margin-left:12px;color:var(--on-navy)}
+header h1{font-size:clamp(28px,5vw,46px)}
+.sub2{margin-top:14px;font-family:var(--serif);font-size:clamp(18px,2.8vw,24px);font-weight:700;color:var(--on-navy)}
+
+/* 권역형 색상: 짙은 청록 + 금색 (겨울 사이트 남색과 구분) */
+:root{
+  --ink:#152321; --navy:#0F3433; --navy-2:#174745; --navy-3:#1E5653;
+  --paper:#F4F6F2; --card:#FFFFFF; --line:#DCE3DC; --muted:#56635F; --dim:#87938F;
+  --s1:#7A5FB8; --s1-lt:#ECE6F7; --s1-dk:#553C93; --s1-on:#B29BEA;
+  --s2:#1F8A7E; --s2-lt:#DCEFEC; --s2-dk:#13655C; --s2-on:#F2C14E;
+  --s3:#D9644A; --s3-lt:#F8E3DC; --s3-dk:#9C3F2B; --s3-on:#F39478;
+  --warn-lt:#FFF4DC; --warn-dk:#8A5A00; --pick:#0F3433;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --ink:#E6EEEC; --navy:#0A2221; --navy-2:#123331; --navy-3:#1A423F;
+  --paper:#0D1C1B; --card:#142826; --line:#25403D; --muted:#A2B3AF; --dim:#7D8F8B;
+  --s1-lt:#2A2140; --s1-dk:#C3AEF2; --s2-lt:#163A36; --s2-dk:#7FD3C7; --s3-lt:#3C2119; --s3-dk:#F6AE97;
+  --warn-lt:#3A2F14; --warn-dk:#F0C870; --pick:#1F8A7E}}
+:root[data-theme="dark"]{
+  --ink:#E6EEEC; --navy:#0A2221; --navy-2:#123331; --navy-3:#1A423F;
+  --paper:#0D1C1B; --card:#142826; --line:#25403D; --muted:#A2B3AF; --dim:#7D8F8B;
+  --s1-lt:#2A2140; --s1-dk:#C3AEF2; --s2-lt:#163A36; --s2-dk:#7FD3C7; --s3-lt:#3C2119; --s3-dk:#F6AE97;
+  --warn-lt:#3A2F14; --warn-dk:#F0C870; --pick:#1F8A7E}
+.apply-band{border-color:var(--s2-on);background:rgba(242,193,78,.13)}
+.apply-band:hover{background:rgba(242,193,78,.22)}
+.ab-lbl,.ab-go{color:var(--s2-on)}
+.path::before{background:linear-gradient(90deg,var(--s2-on),var(--s3-on),var(--s1-on))}
+.list li::before{background:var(--s2)}
+summary::before{color:var(--s2)}
+/* 권역형: 지역 색 */
+.rg{display:inline-block;font-size:12.5px;font-weight:700;border-radius:5px;padding:2px 8px;white-space:nowrap}
+.rg-부천{background:var(--s2-lt);color:var(--s2-dk)}
+.rg-광명{background:var(--s1-lt);color:var(--s1-dk)}
+.rg-시흥{background:var(--s3-lt);color:var(--s3-dk)}
+.fbar{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin:0 0 14px}
+.fbar .gl{font-size:14px;font-weight:700}
+td.rem b{font-size:15px}
+td.rem.low b{color:#C0392B}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) td.rem.low b{color:#FF8A7A}}
+:root[data-theme="dark"] td.rem.low b{color:#FF8A7A}
+tr.both td.tg{background:var(--s2-lt)}
+td.tg{white-space:nowrap;font-weight:700}
+td.tm{white-space:nowrap;font-variant-numeric:tabular-nums}
+.week{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.wday{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px;min-width:0;display:flex;flex-direction:column;gap:8px}
+.wday h3{font-size:16px;font-weight:700;display:flex;justify-content:space-between;align-items:baseline}
+.wday h3 span{font-size:12.5px;color:var(--muted);font-weight:500}
+.wc{border-left:4px solid var(--ca);background:var(--paper);border-radius:8px;padding:7px 9px;display:flex;flex-direction:column;gap:1px;min-width:0}
+.wc b{font-size:14px;line-height:1.35}
+.wc span{font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+.wc.c-부천{--ca:var(--s2)} .wc.c-광명{--ca:var(--s1)} .wc.c-시흥{--ca:var(--s3)}
+.wnone{font-size:13px;color:var(--dim)}
+@media (max-width:860px){.week{grid-template-columns:1fr}}
+.steps3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:22px 0 26px}
+@media (max-width:820px){.steps3{grid-template-columns:1fr}}
+.stc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 18px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.stc .no{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:var(--on-navy);font-weight:900;font-size:14px}
+:root[data-theme="dark"] .stc .no{background:var(--s2)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .stc .no{background:var(--s2)}}
+.stc h3{font-size:18px;margin:0}
+.stc p{font-size:14.5px;color:var(--muted);line-height:1.6}
+.stc a.go{align-self:flex-start;display:inline-block;background:var(--pick);color:#fff;text-decoration:none;font-weight:700;font-size:14.5px;border-radius:999px;padding:8px 16px;margin-top:auto}
+.tel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:26px}
+@media (max-width:760px){.tel{grid-template-columns:1fr}}
+.telc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;gap:4px}
+.telc .k{font-size:13px;font-weight:700;color:var(--muted)}
+.telc a{font-size:22px;font-weight:900;text-decoration:none;font-variant-numeric:tabular-nums}
+.telc span{font-size:13.5px;color:var(--muted)}
+</style>
+</head>
+<body>
+<nav aria-label="바로가기">
+  <div class="wrap nav-in">
+    <div class="brand"><b>2027-1</b> 권역형(광명·부천·시흥) 공동교육과정</div>
+    <div class="nav-links">
+      <a href="#glance">개설 강좌</a>
+      <a href="#week">요일별 보기</a>
+      <a href="#apply">수강신청</a>
+      <a href="#credit">이수 기준</a>
+      <a href="#record">성적·학생부</a>
+      <a href="#faq">자주 묻는 질문</a>
+    </div>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap">
+    <div class="wordmark"><span>광명·부천·시흥 교육지원청</span><span class="wm-line" aria-hidden="true"></span><span>2027학년도 1학기</span></div>
+    <div class="yr" aria-label="2027학년도 1학기"><span class="yn">2027</span><span class="ys">-</span><span class="yn">1</span><span class="yl">학기</span></div>
+    <h1>권역형<span class="b">(광명·부천·시흥)</span><br>온라인 공동교육과정</h1>
+    <p class="sub2">우리 지역을 넘어, 이웃 지역 강좌까지</p>
+    <p class="tagline">광명·부천·시흥 교육지원청이 함께 여는 온라인 공동교육과정입니다. 우리 학교에 없는 과목을 평일 저녁 실시간 쌍방향 수업으로 듣고, 2027학년도 1학기 성적으로 기록됩니다.</p>
+    <div class="meta-row">
+      <span class="pill">개설 <b>53강좌</b> · 광명 10 · 부천 6 · 시흥 37</span>
+      <span class="pill">現 고등학교 1·2학년 (2027학년도 2·3학년)</span>
+    </div>
+    <a class="apply-band" href="#apply"><span class="ab-lbl">수강신청 기간 · 선착순</span><span class="ab-dt"><span class="nw">12. 3.(목) 17:00</span> ~ <span class="nw">12. 6.(일) 17:00</span></span><span class="ab-go">신청 방법 보기 <span aria-hidden="true">→</span></span></a>
+    <a class="cta" href="#glance">내 학년 강좌 보기 <span aria-hidden="true">→</span></a>
+    <div class="path" role="list" aria-label="운영 흐름">
+      <div class="step" role="listitem" style="--c:var(--s2-on)">
+        <div class="dot">01</div>
+        <div class="scard"><div class="nm">수강신청</div><div class="when">12. 3.(목) ~ 12. 6.(일)</div><div class="how">온라인공동교육과정 플랫폼<br>학생 개별 신청 · 선착순</div></div>
+      </div>
+      <div class="step" role="listitem" style="--c:var(--s3-on)">
+        <div class="dot">02</div>
+        <div class="scard"><div class="nm">수강 확정</div><div class="when">신청 마감 후</div><div class="how">수강 확정 결과는<br>소속 학교를 통해 안내</div></div>
+      </div>
+      <div class="step" role="listitem" style="--c:var(--s1-on)">
+        <div class="dot">03</div>
+        <div class="scard"><div class="nm">1학기 수업</div><div class="when">2027학년도 1학기</div><div class="how">평일 저녁 실시간 쌍방향 원격 수업<br>강좌별 요일·시간 운영</div></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="glance">
+  <div class="wrap">
+    <div class="shead"><h2>개설 강좌</h2><span class="tag t-s2">53강좌</span></div>
+    <p class="sdesc">가정통신문 [붙임] 개설 과목 표와 같은 내용입니다. <b>내 학년</b>을 고르면 신청할 수 있는 강좌만 보이고, 번호도 가정통신문 표 번호와 같아집니다.</p>
+    <div class="sum" id="sum"></div>
+    <div class="gsel" role="group" aria-label="학년 선택"><span class="gl">내 학년</span><button type="button" data-gr="all">전체</button><button type="button" data-gr="2">現 1학년 (2027학년도 2학년)</button><button type="button" data-gr="3">現 2학년 (2027학년도 3학년)</button><span class="gn"></span></div>
+    <div class="fbar" role="group" aria-label="지역 선택"><span class="gl">지역</span><div class="chips" id="rchips"></div></div>
+    <div class="tbl-wrap"><table class="glance"><thead><tr><th class="num">번호</th><th>지역</th><th>대상</th><th>개설과목</th><th class="num">학점</th><th>교과정보</th><th>거점교</th><th>수업 요일·시간</th><th class="num">정원</th><th class="num">잔여석</th></tr></thead><tbody id="gbody"></tbody></table></div>
+    <p class="gnote">표가 화면보다 넓으면 옆으로 밀어서 보세요. 대상 학년은 2027학년도 기준이며, 2·3학년 강좌(색 표시)는 두 학년 모두 신청할 수 있습니다. <b>잔여석은 2026. 11. 30. 기준</b>이며 신청 상황에 따라 바뀌므로, 정확한 잔여석은 플랫폼에서 확인하세요. 교과정보: 교과(군) · 일반=일반 선택, 진로=진로 선택, 융합=융합 선택 · P=이수 여부만 기록, 5단계·3단계=성취도 기록. 석차등급은 산출하지 않습니다.</p>
+  </div>
+</section>
+
+<section id="week" class="calsec">
+  <div class="wrap">
+    <div class="shead"><h2>요일별 보기</h2><span class="tag t-s3">평일 저녁</span></div>
+    <p class="sdesc">위에서 고른 <b>학년·지역</b>에 맞는 강좌를 요일별로 모았습니다. 월·수처럼 두 요일에 수업하는 강좌는 두 칸에 모두 나옵니다. 학교 일정·학원 시간과 겹치지 않는지 확인하세요.</p>
+    <div class="legend"><span><i class="lg" style="background:var(--s2)"></i>부천</span><span><i class="lg" style="background:var(--s1)"></i>광명</span><span><i class="lg" style="background:var(--s3)"></i>시흥</span></div>
+    <div class="week" id="wgrid"></div>
+  </div>
+</section>
+
+<section id="apply">
+  <div class="wrap">
+    <div class="shead"><h2>수강신청</h2><span class="tag t-s3">선착순</span></div>
+    <p class="sdesc">권역형 강좌는 모두 <b>온라인공동교육과정 플랫폼</b>에서 학생이 직접 신청합니다. 강좌별 잔여석 범위에서 선발하며, 잔여석이 없는 강좌는 대기자로 신청됩니다.</p>
+    <div class="tl">
+      <div class="tl-item hot"><span class="lbl">수강신청</span><span class="dt">12. 3.(목) 17:00<br>~ 12. 6.(일) 17:00</span><span class="ds">플랫폼 개별 신청, 선착순</span></div>
+      <div class="tl-item"><span class="lbl">수강 확정</span><span class="dt">신청 마감 후</span><span class="ds">소속 학교를 통해 결과 안내</span></div>
+      <div class="tl-item"><span class="lbl">수업</span><span class="dt">2027학년도 1학기</span><span class="ds">강좌별 요일·시간에 실시간 쌍방향 수업</span></div>
+    </div>
+    <div class="qralert" role="note">⚠ <b>우리 학교 교육과정(3년 편제표)에 편성되지 않은 과목만 신청할 수 있습니다.</b> 학교마다 신청할 수 없는 과목이 다를 수 있으니, <b>학교에서 받은 가정통신문</b>을 먼저 확인하고 신청하세요. (개설교 소속 학생은 소속교의 공동교육과정 개설 강좌를 수강할 수 있습니다.)</div>
+    <div class="olbox">
+      <div class="ol-l">
+        <div class="ol-top"><span class="ol-chip">◷ 온라인 강좌</span><span class="ol-sub">교육디지털원패스 학생 회원가입 후 신청</span></div>
+        <p class="ol-main">온라인 강좌는 <a href="https://online.goe.go.kr/goecr" target="_blank" rel="noopener">온라인공동교육과정 플랫폼(https://online.goe.go.kr/goecr)</a>에서 신청</p>
+        <p class="ol-note">교육디지털원패스 회원가입: <a href="https://edupass.neisplus.kr" target="_blank" rel="noopener">edupass.neisplus.kr</a> · 본인 인증이 어려우면 담임 선생님께 가입 지원을 요청할 수 있습니다.</p>
+      </div>
+      <a class="ol-btn" href="https://online.goe.go.kr/goecr" target="_blank" rel="noopener">온라인 강좌 수강신청 바로가기 <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="tel">
+      <div class="telc"><span class="k">플랫폼 회원가입 문의 · 고객센터(기술)</span><a href="tel:070-4115-8025">☏ 070-4115-8025</a><span>09:00 ~ 18:00 (점심 12:00 ~ 13:00)</span></div>
+      <div class="telc"><span class="k">교육디지털원패스 문의 · 나이스 중앙상담센터 대국민콜센터</span><a href="tel:1600-7440">☏ 1600-7440</a><span>08:00 ∼ 18:00 (수, 금 17:30)</span></div>
+    </div>
+    <div class="two">
+      <div class="panel">
+        <h3>신청 전에 확인하세요</h3>
+        <ul class="list">
+          <li>공동교육과정은 <b>선착순 신청 및 선발</b> 방식으로 운영합니다.</li>
+          <li>학생 수강 기준: <b>학생의 3년간 정규교육과정 기준으로 본교에 개설되지 않은 과목</b></li>
+          <li><b>대상 학년</b>을 확인하세요. 대상 학년은 2027학년도 기준이며, 2·3학년 강좌는 두 학년 모두 신청할 수 있습니다.</li>
+          <li><b>1인 1개 강좌까지만</b> 수강신청할 수 있습니다. (2과목 이상 수강신청 시, 모두 수강취소함)</li>
+          <li><b>중복이수는 불가</b>하므로, 기존에 이수한 과목이 아닌지 반드시 확인하세요.</li>
+          <li>소속교, 학번, 이름, 연락처가 정확하지 않을 경우 선발되지 않을 수 있습니다.</li>
+          <li>명단이 확정된 이후는 <b>수강 포기가 불가능</b>하므로 신중히 신청하세요.</li>
+          <li>수강신청 기간 이후에는 <b>추가 신청이 불가</b>합니다.</li>
+          <li>원활한 운영을 위해, 거점교 업무담당교사 및 수업교사의 연락과 안내 사항을 반드시 확인하세요.</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>수업 방식</h3>
+        <ul class="list">
+          <li><b>53강좌 모두</b> 온라인 플랫폼을 이용한 <b>실시간 쌍방향 원격 수업</b>입니다. 카메라와 마이크가 있는 기기가 필요합니다.</li>
+          <li>일과시간 외 <b>평일 저녁</b>에 수업합니다. 요일과 시간은 강좌마다 다르니 <a href="#week">요일별 보기</a>에서 확인하세요.</li>
+          <li>수업 시작 시간은 해당 과목 교사 및 개설교 학교 상황에 따라 바뀔 수 있습니다. (변경 시 개설교에서 수업 시작 전 공지)</li>
+          <li>예정된 요일 외에 참여 학생 학교들의 학사일정으로 인해 다른 요일의 수업이 있을 수 있습니다.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="credit">
+  <div class="wrap">
+    <div class="shead"><h2>이수 기준</h2></div>
+    <div class="sdesc">공동교육과정으로 개설되는 모든 과목에 학점 이수 인정 기준 적용<br>‒ (공통 과목) 과목출석률과 학업성취율 동시 충족 시 이수 인정 ※ 1학점당 수업량(16회)의 2/3 이상 출석, 학업성취율 40% 이상<br>‒ (선택 과목) 과목출석률 기준만 적용 ※ 1학점당 수업량(16회)의 2/3 이상 출석</div>
+    <div class="notice" role="note" style="margin:16px 0 0"><span aria-hidden="true">●</span><span>과목 이수 기준을 충족하지 못해 미도달한 경우 <b>최소 성취수준 보장지도 및 추가학습</b>을 통해 학점 취득 기회 제공<br>※ (추가학습 이수 기준) 1학점당 3시수 이상(예: 4학점 과목의 경우 12시수 이상)<br>공동교육과정을 포함해 과목 이수 기준 미도달 대상자가 최소 성취수준 보장지도 및 추가학습을 총 운영시수의 3분의 2 이상 미참여 시, 교과학습발달상황 양식 내 비고란에 <b>미이수</b> 기재됨</span></div>
+  </div>
+</section>
+
+<section id="record">
+  <div class="wrap">
+    <div class="shead"><h2>성적·학생부·출결</h2></div>
+    <p class="sdesc">수업과 평가는 거점교가 맡고, 성적과 세부능력 및 특기사항은 소속 학교로 보내져 1학기 기록에 반영됩니다.</p>
+    <div class="rules">
+      <div class="rule">
+        <h3>성적</h3>
+        <p>원점수, 성취도, 수강자수 등을 산출하지만 <b>석차등급란에는 '·'</b>을 입력합니다. 보건·교육의 이해·인간과 심리·인간과 철학 같은 <b>교양 교과(군) 과목</b>은 이 산출 항목에서 빠지고 <b>이수(P)</b>로 기록합니다.</p>
+      </div>
+      <div class="rule">
+        <h3>세부능력 및 특기사항</h3>
+        <p>거점교 선생님이 학교생활기록 작성 및 관리지침에 따라 작성해 소속 학교로 보냅니다. 모든 학생의 세특은 아래 문구로 시작합니다.</p>
+        <p class="quote">공동교육과정(과목명)을 이수함.</p>
+      </div>
+      <div class="rule">
+        <h3>출결</h3>
+        <p>※ 학기 중 출결에 반영하지 않음<br>(일과 외) 출결 미반영, 학교 간 상황을 고려하여 나이스(NEIS)를 활용하지 않고 별도의 학생 출석부로 관리<br>※ 출결 현황은 학생 소속 학교에 공문으로 발송하되(출석부 별도 관리), 이수 여부 심의자료로 활용하며, NEIS 출결상황에는 입력하지 않음</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="shead"><h2>자주 묻는 질문</h2></div>
+    <p class="sdesc">「2026 함께 만들어가는 학생중심 학교교육과정 도움 자료집(고등학교)」의 공동교육과정 운영 Q&amp;A 중 학생·학부모에게 필요한 내용을 옮겼습니다. 이수 기준과 학교생활기록부 기재는 운영 계획 문구를 옮겼습니다. 더 궁금한 점은 소속 학교 공동교육과정 담당 선생님께 문의하세요.</p>
+    <details><summary>Q. 05 공동교육과정에서 한 학기에 몇 과목(학점)까지 수강할 수 있나요?</summary><div class="a">[2022 개정 교육과정(2026학년도 1, 2학년)] 한 학기에 최대 2개 과목을 수강할 수 있습니다. 학생에게 부담이 되지 않도록 과도한 수강은 지양하며, 세부 사항은 교육지원청마다 다를 수 있습니다.<span class="src">출처: 2026 함께 만들어가는 학생중심 학교교육과정 도움 자료집(고등학교) 231쪽</span></div></details>
+    <details><summary>Q. 09 공동교육과정 참여 학생이 언제까지 수강을 취소할 수 있으며, 수강 취소 처리 절차는 어떻게 되나요?</summary><div class="a">수강취소기간은 1회 수업 종료 후부터 2회 수업 시작 전까지이며, 수강 취소 기간 이후에는 수강 취소가 불가능합니다. 수강취소 절차는 학생 소속학교의 공동교육과정 업무담당교사가 학생으로부터 취소원을 받아서 소속 교육지원청과 거점교에 공문으로 발송합니다.<span class="src">출처: 2026 함께 만들어가는 학생중심 학교교육과정 도움 자료집(고등학교) 232쪽</span></div></details>
+    <details><summary>Q. 26 중도 포기를 요청하는 학생이 있습니다. 어떻게 조치를 해야 하나요?</summary><div class="a">중도 포기는 불가합니다. 공동교육과정 수강 학생 확정 후에는 수강 대상자를 변경하지 않습니다.<span class="src">출처: 2026 함께 만들어가는 학생중심 학교교육과정 도움 자료집(고등학교) 235쪽(일부)</span></div></details>
+    <details><summary>Q. 11 일과 외 실시하는 공동교육과정의 이수 처리 기준은 어떻게 되나요?</summary><div class="a">공동교육과정으로 개설되는 모든 과목에 학점 이수 인정 기준 적용<br>‒ (공통 과목) 과목출석률과 학업성취율 동시 충족 시 이수 인정 ※ 1학점당 수업량(16회)의 2/3 이상 출석, 학업성취율 40% 이상<br>‒ (선택 과목) 과목출석률 기준만 적용 ※ 1학점당 수업량(16회)의 2/3 이상 출석<br>· 과목 이수 기준을 충족하지 못해 미도달한 경우 최소 성취수준 보장지도 및 추가학습을 통해 학점 취득 기회 제공<span class="src">출처: 2027학년도 공동교육과정 운영 계획(경기도부천교육지원청) – 출결·이수 기준 및 나이스 입력</span></div></details>
+    <details><summary>Q. 13 수강생이 학교 행사 참여로 공동교육과정 수업에 참석하지 못한다고 합니다. 이런 경우 학생의 출결 처리 절차는 어떻게 되나요?</summary><div class="a">참여교에서 사전에 거점교 및 중심거점교로 관련 증빙 서류가 포함된 공문을 발송한 경우에 한하여 출석 인정 결과로 처리할 수 있습니다.<span class="src">출처: 2026 함께 만들어가는 학생중심 학교교육과정 도움 자료집(고등학교) 233쪽</span></div></details>
+    <details><summary>Q. 16 수강생 소속학교의 정기시험 기간 동안에 일과 외 공동교육과정 수업이 진행될 예정입니다. 이 기간 동안 학생이 수업에 참여하지 않아도 출석 인정이 되나요?</summary><div class="a">참여교에서 정기시험 기간 동안 출석 인정 처리 요청 공문을 사전에 거점교에 발송한 경우 출석인정이 됩니다. 단, 정기시험 기간 전에 정기시험 시험 준비로 인하여 수업에 참여하지 않은 경우는 수업에 출석하지 않은 것으로 처리됩니다.<br><b>[참고] 출석 인정 사유 예시</b><br>· 출석 인정 사유: 거점교 출결 인정에 따른 가족, 친인척 경조사 / 소속학교 교육과정에 편성된 행사활동에 참여한 경우 / 소속학교 정기시험 기간에 공동교육과정 수업이 진행되는 경우 / 법정 감염병에 의한 결석 / 학교장의 허가를 받은 교외체험학습 등<br>· 출석 인정 불가 사유: 출석 인정 증빙 서류를 공문으로 제출하지 않은 경우 / 소속학교의 정기시험 및 수행평가 대비 등<span class="src">출처: 2026 함께 만들어가는 학생중심 학교교육과정 도움 자료집(고등학교) 233쪽</span></div></details>
+    <details><summary>Q. 15 출석으로 인정하기 위해서 수업에 불참한 수강생을 대상으로 추가 수업을 하거나 수업 자료를 별도로 제공할 수 있나요?</summary><div class="a">수업에 불참한 수강생을 대상으로 추가 수업을 하거나 수업 자료를 별도로 제공한다고 하더라도 출석으로 인정하지 않습니다. 다만, 학습 지원을 위해서 추가 수업을 하거나 수업 자료를 별도로 제공할 수 있습니다.<span class="src">출처: 2026 함께 만들어가는 학생중심 학교교육과정 도움 자료집(고등학교) 233쪽</span></div></details>
+    <details><summary>[성적 처리 방식] 공동교육과정으로 이수한 과목의 성적은 어떻게 처리되나요?</summary><div class="a">공동교육과정으로 이수한 과목은 교과, 과목, 학점, 원점수/과목평균, 성취도, 성취도별 분포비율, 석차등급, 수강자수를 산출하되, 석차등급란에는 ·을 입력함.<br>· 보통교과, 전문 교과: 학점, 원점수/과목평균, 성취도, 성취도별 분포비율, 석차등급, 수강자수(성취도 5단계)<br>· 교양 교과(군): 학점, 이수여부(P)<span class="src">출처: 2026 함께 만들어가는 학생중심 학교교육과정 도움 자료집(고등학교) 215쪽(Ⅳ-3-다. 과목별 성적 처리 방식)</span></div></details>
+    <details><summary>Q. 28 2022 개정 교육과정을 적용받는 2026학년도 고등학교 1, 2학년 학생이 공동교육과정을 수강한 경우 학교생활기록부는 어떻게 기재가 되나요?</summary><div class="a">공동교육과정을 포함해 과목 이수 기준 미도달 대상자가 최소 성취수준 보장지도 및 추가학습을 총 운영시수의 3분의 2 이상 미참여 시, 교과학습발달상황 양식 내 비고란에 미이수 기재됨<br>‘세부능력 및 특기사항’ 란은 모든 학생을 대상으로 과목별 성취기준에 따른 성취수준의 특성 및 학습활동 참여도 등을 구체적으로 입력<br>(거점교 및 참여학교 학생 공통) 공동교육과정(과목명)을 이수함. ~(중략)<span class="src">출처: 2027학년도 공동교육과정 운영 계획(경기도부천교육지원청) – 출결·이수 기준 및 나이스 입력</span></div></details>
+    <details><summary>Q. 27 학기를 다르게 하여 동일한 과목을 공동교육과정을 통해 수강할 수 있나요?</summary><div class="a">수강할 수 없습니다. 2022 개정 교육과정에서는 학교는 학생이 모든 과목을 학기 단위로 이수할 수 있도록 편성·운영해야 합니다. 즉, 학생은 이수하는 과목을 한 학기 내에 이수해야 합니다. 학교는 학생들이 학기 단위로 과목을 이수할 때, 이미 수강한 과목을 공동교육과정 등 다른 형태로 다시 수강하는 중복 사례가 발생하지 않도록 지도할 필요가 있습니다.<span class="src">출처: 2026 함께 만들어가는 학생중심 학교교육과정 도움 자료집(고등학교) 235쪽</span></div></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>경기도부천교육지원청 중등교육지원과</b> · 2027학년도 1학기 권역형(광명·부천·시흥) 온라인 공동교육과정</p>
+    <p>강좌 정보는 광명·부천·시흥 교육지원청 권역형 개설 강좌 자료(2026. 11. 30. 기준)이며, 추진 상황에 따라 바뀔 수 있습니다.</p>
+  </div>
+</footer>
+
+<script>
+const C=[{"rg": "부천", "n": "국제 정치", "s": "원종고", "g": [2], "c": 3, "info": "사회/진로·5단계", "d": ["월", "수"], "t": "18:00~20:50", "cap": 20, "rem": 3, "note": ""}, {"rg": "부천", "n": "교육의 이해C", "s": "부천여자고", "g": [2, 3], "c": 2, "info": "교양/진로·P", "d": ["수"], "t": "18:00~19:50", "cap": 20, "rem": 1, "note": ""}, {"rg": "부천", "n": "고급 화학A", "s": "부천고", "g": [3], "c": 3, "info": "과학/진로·5단계", "d": ["수"], "t": "18:00~20:50", "cap": 20, "rem": 7, "note": ""}, {"rg": "부천", "n": "고급 화학B", "s": "소사고", "g": [3], "c": 3, "info": "과학/진로·5단계", "d": ["수"], "t": "18:00~20:30", "cap": 20, "rem": 12, "note": ""}, {"rg": "부천", "n": "보건C", "s": "시온고", "g": [3], "c": 2, "info": "교양/진로·P", "d": ["수"], "t": "18:00~19:50", "cap": 20, "rem": 9, "note": ""}, {"rg": "부천", "n": "고급 생명과학", "s": "역곡고", "g": [3], "c": 3, "info": "과학/진로·5단계", "d": ["월", "수"], "t": "18:00~20:50", "cap": 20, "rem": 8, "note": ""}, {"rg": "광명", "n": "프로그래밍", "s": "광명고", "g": [2], "c": 3, "info": "전문/진로·5단계", "d": ["화"], "t": "17:30~20:20", "cap": 12, "rem": 12, "note": ""}, {"rg": "광명", "n": "생명 공학 기술", "s": "광명북고", "g": [2], "c": 3, "info": "전문/진로·5단계", "d": ["목"], "t": "18:00~20:50", "cap": 10, "rem": 2, "note": "수업 시작 18:30으로 바뀔 수 있음"}, {"rg": "광명", "n": "기업과 경영전략", "s": "광문고", "g": [2, 3], "c": 2, "info": "전문/진로·5단계", "d": ["수"], "t": "17:00~18:40", "cap": 15, "rem": 6, "note": ""}, {"rg": "광명", "n": "웹프로그래밍", "s": "광문고", "g": [2], "c": 3, "info": "전문/진로·5단계", "d": ["월"], "t": "17:30~20:20", "cap": 15, "rem": 14, "note": ""}, {"rg": "광명", "n": "교육의 이해", "s": "광휘고", "g": [2, 3], "c": 2, "info": "교양/진로·P", "d": ["수"], "t": "18:00~19:40", "cap": 15, "rem": 2, "note": ""}, {"rg": "광명", "n": "인간과 철학", "s": "광휘고", "g": [2, 3], "c": 2, "info": "교양/진로·P", "d": ["목"], "t": "18:00~19:40", "cap": 10, "rem": 6, "note": ""}, {"rg": "광명", "n": "로봇 기구 개발", "s": "명문고", "g": [2], "c": 3, "info": "전문/진로·5단계", "d": ["금"], "t": "17:30~20:20", "cap": 15, "rem": 13, "note": ""}, {"rg": "광명", "n": "국제 정치", "s": "소하고", "g": [2], "c": 3, "info": "사회/진로·5단계", "d": ["목"], "t": "18:00~20:40", "cap": 8, "rem": 5, "note": ""}, {"rg": "광명", "n": "생태와 환경", "s": "진성고", "g": [2, 3], "c": 2, "info": "교양/일반·P", "d": ["화"], "t": "17:30~19:20", "cap": 15, "rem": 12, "note": ""}, {"rg": "광명", "n": "물리학 실험", "s": "진성고", "g": [2], "c": 3, "info": "과학/융합·5단계", "d": ["목"], "t": "17:30~20:20", "cap": 10, "rem": 3, "note": ""}, {"rg": "시흥", "n": "고급 물리학1", "s": "신천고", "g": [3], "c": 3, "info": "과학/진로·5단계", "d": ["화"], "t": "18:00~20:40", "cap": 20, "rem": 7, "note": ""}, {"rg": "시흥", "n": "고급 물리학2", "s": "시흥매화고", "g": [3], "c": 3, "info": "과학/진로·5단계", "d": ["화"], "t": "18:00~20:40", "cap": 20, "rem": 13, "note": ""}, {"rg": "시흥", "n": "고급 화학1", "s": "소래고", "g": [3], "c": 3, "info": "과학/진로·5단계", "d": ["화"], "t": "18:00~20:40", "cap": 20, "rem": 13, "note": ""}, {"rg": "시흥", "n": "고급 생명과학1", "s": "목감고", "g": [3], "c": 3, "info": "과학/진로·5단계", "d": ["화"], "t": "18:00~20:40", "cap": 20, "rem": 11, "note": ""}, {"rg": "시흥", "n": "고급 생명과학2", "s": "군서고", "g": [3], "c": 3, "info": "과학/진로·5단계", "d": ["화"], "t": "18:00~20:40", "cap": 20, "rem": 11, "note": ""}, {"rg": "시흥", "n": "고급 지구과학", "s": "신천고", "g": [3], "c": 3, "info": "과학/진로·5단계", "d": ["화"], "t": "18:00~20:40", "cap": 20, "rem": 15, "note": ""}, {"rg": "시흥", "n": "교육의 이해3", "s": "시흥능곡고", "g": [2, 3], "c": 2, "info": "교양/진로·P", "d": ["화"], "t": "18:00~19:50", "cap": 20, "rem": 12, "note": ""}, {"rg": "시흥", "n": "인간과 심리2", "s": "장곡고", "g": [2, 3], "c": 2, "info": "교양/진로·P", "d": ["화"], "t": "18:00~19:50", "cap": 20, "rem": 13, "note": ""}, {"rg": "시흥", "n": "인간과 철학1", "s": "신천고", "g": [2, 3], "c": 2, "info": "교양/진로·P", "d": ["화"], "t": "18:00~19:50", "cap": 20, "rem": 9, "note": ""}, {"rg": "시흥", "n": "인간과 철학2", "s": "군서고", "g": [2, 3], "c": 2, "info": "교양/진로·P", "d": ["화"], "t": "18:00~19:50", "cap": 20, "rem": 15, "note": ""}, {"rg": "시흥", "n": "보건2", "s": "소래고", "g": [2, 3], "c": 2, "info": "교양/진로·P", "d": ["화"], "t": "18:00~19:50", "cap": 20, "rem": 8, "note": ""}, {"rg": "시흥", "n": "보건3", "s": "시흥고", "g": [2, 3], "c": 2, "info": "교양/진로·P", "d": ["화"], "t": "18:00~19:50", "cap": 20, "rem": 9, "note": ""}, {"rg": "시흥", "n": "국제 경제1", "s": "목감고", "g": [2, 3], "c": 3, "info": "사회/진로·5단계", "d": ["화"], "t": "18:00~20:40", "cap": 20, "rem": 12, "note": ""}, {"rg": "시흥", "n": "국제 경제2", "s": "은행고", "g": [2, 3], "c": 3, "info": "사회/진로·5단계", "d": ["화"], "t": "18:00~20:40", "cap": 20, "rem": 13, "note": ""}, {"rg": "시흥", "n": "프랑스어 회화", "s": "목감고", "g": [2, 3], "c": 3, "info": "제2외국어/진로·5단계", "d": ["화"], "t": "18:00~20:40", "cap": 20, "rem": 13, "note": ""}, {"rg": "시흥", "n": "스페인어 회화", "s": "시흥능곡고", "g": [2, 3], "c": 3, "info": "제2외국어/진로·5단계", "d": ["화"], "t": "18:00~20:40", "cap": 20, "rem": 11, "note": ""}, {"rg": "시흥", "n": "독일어 회화", "s": "배곧고", "g": [2, 3], "c": 3, "info": "제2외국어/진로·5단계", "d": ["화"], "t": "18:00~20:40", "cap": 20, "rem": 17, "note": ""}, {"rg": "시흥", "n": "경제 수학", "s": "함현고", "g": [2, 3], "c": 3, "info": "수학/진로·5단계", "d": ["화"], "t": "18:00~20:40", "cap": 20, "rem": 13, "note": ""}, {"rg": "시흥", "n": "한국 사회의 이해", "s": "장곡고", "g": [2, 3], "c": 3, "info": "사회/진로·5단계", "d": ["화"], "t": "18:00~20:40", "cap": 20, "rem": 9, "note": ""}, {"rg": "시흥", "n": "국제 관계의 이해", "s": "함현고", "g": [2, 3], "c": 3, "info": "사회/진로·5단계", "d": ["화"], "t": "18:00~20:40", "cap": 20, "rem": 11, "note": ""}, {"rg": "시흥", "n": "로봇과 공학세계", "s": "서해고", "g": [2, 3], "c": 3, "info": "기술·가정/진로·5단계", "d": ["화"], "t": "18:00~20:40", "cap": 20, "rem": 11, "note": ""}, {"rg": "시흥", "n": "미술 감상과 비평", "s": "함현고", "g": [2, 3], "c": 2, "info": "예술/진로·3단계", "d": ["화"], "t": "18:00~19:50", "cap": 20, "rem": 19, "note": ""}, {"rg": "시흥", "n": "드로잉", "s": "정왕고", "g": [2, 3], "c": 3, "info": "예술/진로·5단계", "d": ["목"], "t": "18:00~20:40", "cap": 20, "rem": 4, "note": ""}, {"rg": "시흥", "n": "미술 이론", "s": "배곧고", "g": [2, 3], "c": 3, "info": "예술/진로·5단계", "d": ["목"], "t": "18:00~20:40", "cap": 20, "rem": 19, "note": ""}, {"rg": "시흥", "n": "음악 감상과 비평", "s": "군서고", "g": [2, 3], "c": 2, "info": "예술/진로·3단계", "d": ["목"], "t": "18:00~19:50", "cap": 20, "rem": 19, "note": ""}, {"rg": "시흥", "n": "논술", "s": "시흥능곡고", "g": [2, 3], "c": 2, "info": "교양/융합·P", "d": ["목"], "t": "18:00~19:50", "cap": 20, "rem": 16, "note": ""}, {"rg": "시흥", "n": "국제 정치", "s": "목감고", "g": [2, 3], "c": 3, "info": "사회/진로·5단계", "d": ["목"], "t": "18:00~20:40", "cap": 20, "rem": 11, "note": ""}, {"rg": "시흥", "n": "세계 문제와 미래 사회", "s": "배곧고", "g": [2, 3], "c": 3, "info": "사회/진로·5단계", "d": ["목"], "t": "18:00~20:40", "cap": 20, "rem": 15, "note": ""}, {"rg": "시흥", "n": "인간과 경제활동", "s": "은행고", "g": [2, 3], "c": 2, "info": "교양/융합·P", "d": ["목"], "t": "18:00~19:50", "cap": 20, "rem": 13, "note": ""}, {"rg": "시흥", "n": "실용 통계", "s": "신천고", "g": [2, 3], "c": 3, "info": "수학/융합·5단계", "d": ["목"], "t": "18:00~20:40", "cap": 20, "rem": 17, "note": ""}, {"rg": "시흥", "n": "인공지능 수학", "s": "시흥매화고", "g": [2, 3], "c": 3, "info": "수학/진로·5단계", "d": ["목"], "t": "18:00~20:40", "cap": 20, "rem": 14, "note": ""}, {"rg": "시흥", "n": "프로그래밍", "s": "배곧고", "g": [2, 3], "c": 3, "info": "전문/진로·5단계", "d": ["목"], "t": "18:00~20:40", "cap": 20, "rem": 7, "note": ""}, {"rg": "시흥", "n": "창의 공학 설계", "s": "장곡고", "g": [2, 3], "c": 3, "info": "기술·가정/융합·5단계", "d": ["목"], "t": "18:00~20:40", "cap": 20, "rem": 12, "note": ""}, {"rg": "시흥", "n": "삶과 종교", "s": "군서고", "g": [2, 3], "c": 2, "info": "교양/진로·P", "d": ["목"], "t": "18:00~19:50", "cap": 20, "rem": 15, "note": ""}, {"rg": "시흥", "n": "생애 설계와 자립", "s": "은행고", "g": [2, 3], "c": 2, "info": "기술·가정/융합·5단계", "d": ["목"], "t": "18:00~19:50", "cap": 20, "rem": 11, "note": ""}, {"rg": "시흥", "n": "전공 기초 일본어", "s": "시흥능곡고", "g": [2, 3], "c": 3, "info": "제2외국어/진로·5단계", "d": ["목"], "t": "18:00~20:40", "cap": 20, "rem": 3, "note": ""}, {"rg": "시흥", "n": "마케팅과 광고2", "s": "시흥고", "g": [2, 3], "c": 3, "info": "전문/진로·5단계", "d": ["목"], "t": "18:00~20:40", "cap": 20, "rem": 3, "note": ""}];
+const ORD={"부천":0,"광명":1,"시흥":2};
+C.forEach((c,i)=>c.i=i);
+let GR="all", RG="all";
+try{const u=new URLSearchParams(location.search).get("g"); if(u==="2"||u==="3") GR=u;}catch(e){}
+const esc=s=>String(s).replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
+const grOK=c=>GR==="all"||c.g.includes(+GR);
+const rgOK=c=>RG==="all"||c.rg===RG;
+function list(){return C.filter(grOK).slice().sort((a,b)=>ORD[a.rg]-ORD[b.rg]||a.i-b.i);}
+function gtxt(c){return c.g.length>1?"2, 3학년":c.g[0]+"학년";}
+function info(c){const p=c.info.split("/");return '<span>'+esc(p[0])+'</span><span>'+esc(p[1])+'</span>';}
+function render(){
+  const L=list(); const V=L.filter(rgOK);
+  document.querySelectorAll(".gsel button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.gr===GR));
+  document.querySelector(".gsel .gn").textContent=GR==="all"?"53강좌 전체":"신청 가능 "+L.length+"강좌";
+  const rc=document.getElementById("rchips");
+  rc.innerHTML=["all","부천","광명","시흥"].map(r=>{const n=r==="all"?L.length:L.filter(c=>c.rg===r).length;return '<button type="button" class="chip" data-rg="'+r+'" aria-pressed="'+(RG===r)+'">'+(r==="all"?"전체":r)+'<span class="n">'+n+'</span></button>';}).join("");
+  rc.querySelectorAll("button").forEach(b=>b.onclick=()=>{RG=b.dataset.rg;render();});
+  const tot=L.reduce((s,c)=>s+c.rem,0);
+  document.getElementById("sum").innerHTML=
+    '<div class="sbox"><span class="k">'+(GR==="all"?"전체 강좌":"신청 가능 강좌")+'</span><b>'+L.length+'강좌</b><span class="s">잔여석 합계 '+tot+'석</span></div>'+
+    ["부천","광명","시흥"].map(r=>{const a=L.filter(c=>c.rg===r);return '<div class="sbox"><span class="k">'+r+'</span><b>'+a.length+'강좌</b><span class="s">잔여석 '+a.reduce((s,c)=>s+c.rem,0)+'석</span></div>';}).join("");
+  const tb=document.getElementById("gbody");
+  tb.innerHTML=V.length?V.map(c=>{const no=L.indexOf(c)+1;return '<tr class="'+(c.g.length>1?"both":"")+'"><td class="num">'+(GR==="all"?c.i0:no)+'</td><td><span class="rg rg-'+c.rg+'">'+c.rg+'</span></td><td class="tg">'+gtxt(c)+'</td><td><b>'+esc(c.n)+'</b></td><td class="num">'+c.c+'</td><td class="info">'+info(c)+'</td><td>'+esc(c.s)+'</td><td class="tm">'+esc(c.d.join("·"))+' '+esc(c.t)+(c.note?'<span class="split">'+esc(c.note)+'</span>':'')+'</td><td class="num">'+c.cap+'</td><td class="num rem'+(c.rem<=3?" low":"")+'"><b>'+c.rem+'</b></td></tr>';}).join(""):'<tr><td colspan="10" class="empty">조건에 맞는 강좌가 없습니다.</td></tr>';
+  const W=["월","화","수","목","금"];
+  document.getElementById("wgrid").innerHTML=W.map(d=>{const a=V.filter(c=>c.d.includes(d)).sort((x,y)=>x.t.localeCompare(y.t)||ORD[x.rg]-ORD[y.rg]);
+    return '<div class="wday"><h3>'+d+'요일<span>'+a.length+'강좌</span></h3>'+(a.length?a.map(c=>'<div class="wc c-'+c.rg+'"><b>'+esc(c.n)+'</b><span>'+esc(c.t)+' · '+c.rg+' '+esc(c.s)+'</span><span>'+gtxt(c)+' · '+c.c+'학점 · 잔여 '+c.rem+'석</span></div>').join(""):'<span class="wnone">수업 없음</span>')+'</div>';}).join("");
+}
+C.slice().sort((a,b)=>ORD[a.rg]-ORD[b.rg]||a.i-b.i).forEach((c,k)=>c.i0=k+1);
+document.querySelectorAll(".gsel button").forEach(b=>b.addEventListener("click",()=>{GR=b.dataset.gr;render();}));
+render();
+</script>
+</body>
+</html>
