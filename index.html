@@ -384,6 +384,19 @@ footer p+p{margin-top:6px}
 .ol-btn:hover{filter:brightness(1.12)}
 @media (max-width:560px){.ol-btn{width:100%;justify-content:center}}
 
+.cta-row{display:flex;flex-wrap:wrap;gap:10px 12px;margin-top:22px}
+.cta-row .cta{margin-top:0}
+.cta2{background:transparent;color:var(--on-navy);border:2px solid var(--s2-on)}
+.olbox{background:var(--navy);color:var(--on-navy);border:3px solid var(--s2-on);box-shadow:0 10px 28px rgba(15,52,51,.22);padding:26px 28px;margin:4px 0 24px}
+.ol-chip{background:var(--s2-on);color:var(--navy);border:0;font-size:14px;font-weight:900;padding:5px 14px}
+.ol-sub{color:var(--on-navy-2);font-size:15px}
+.ol-main{font-size:clamp(18px,2.4vw,22px);font-weight:900;color:var(--on-navy)}
+.ol-main a{color:var(--s2-on);text-decoration-color:var(--s2-on)}
+.ol-note{color:var(--on-navy-2)}
+.ol-note a{color:var(--s2-on)}
+.ol-btn{background:var(--s2-on);color:var(--navy);font-size:18px;font-weight:900;padding:16px 26px;border-radius:14px}
+.ol-btn:hover{filter:brightness(1.06)}
+
 .yr{display:flex;align-items:baseline;gap:2px;margin:0 0 10px;color:var(--s2-on);font-weight:900;line-height:1;font-variant-numeric:tabular-nums}
 .yr .yn{font-size:clamp(56px,11vw,104px);letter-spacing:-.02em}
 .yr .ys{font-size:clamp(44px,8vw,80px);margin:0 4px}
@@ -470,7 +483,7 @@ td.tm{white-space:nowrap;font-variant-numeric:tabular-nums}
       <span class="pill">現 고등학교 1·2학년 (2027학년도 2·3학년)</span>
     </div>
     <a class="apply-band" href="#apply"><span class="ab-lbl">수강신청 기간 · 선착순</span><span class="ab-dt"><span class="nw">12. 3.(목) 17:00</span> ~ <span class="nw">12. 6.(일) 17:00</span></span><span class="ab-go">신청 방법 보기 <span aria-hidden="true">→</span></span></a>
-    <a class="cta" href="#glance">내 학년 강좌 보기 <span aria-hidden="true">→</span></a>
+    <div class="cta-row"><a class="cta" href="#glance">내 학년 강좌 보기 <span aria-hidden="true">→</span></a><a class="cta cta2" href="https://online.goe.go.kr/goecr" target="_blank" rel="noopener">수강신청 사이트 바로가기 <span aria-hidden="true">↗</span></a></div>
   </div>
 </header>
 
@@ -496,11 +509,6 @@ td.tm{white-space:nowrap;font-variant-numeric:tabular-nums}
 <section id="apply">
   <div class="wrap">
     <div class="shead"><h2>수강신청</h2><span class="tag t-s3">선착순</span></div>
-    <div class="tl">
-      <div class="tl-item hot"><span class="lbl">수강 신청 기간 · 선착순 선발</span><span class="dt">12. 3.(목) 17:00<br>~ 12. 6.(일) 17:00</span><span class="ds">해당 시각 이전, 이후에 제출된 신청은 접수되지 않음</span></div>
-      <div class="tl-item"><span class="lbl">신청 대상</span><span class="dt">現 고1·고2</span><span class="ds">부천 관내 2026학년도 고등학교 1, 2학년 재학생 중 참여 희망 학생(2027학년도 기준 2, 3학년)</span></div>
-      <div class="tl-item"><span class="lbl">운영 기간</span><span class="dt">2027학년도 1학기</span><span class="ds">강좌별 잔여석 범위에서 선발하며, 잔여석이 없는 강좌는 대기자로 신청됨</span></div>
-    </div>
     <div class="olbox">
       <div class="ol-l">
         <div class="ol-top"><span class="ol-chip">◷ 온라인 강좌</span><span class="ol-sub">교육디지털원패스 학생 회원가입 후 신청</span></div>
@@ -508,6 +516,11 @@ td.tm{white-space:nowrap;font-variant-numeric:tabular-nums}
         <p class="ol-note">교육디지털원패스 회원가입: <a href="https://edupass.neisplus.kr" target="_blank" rel="noopener">edupass.neisplus.kr</a> · 본인 인증이 어려우면 담임 선생님께 가입 지원을 요청할 수 있습니다.</p>
       </div>
       <a class="ol-btn" href="https://online.goe.go.kr/goecr" target="_blank" rel="noopener">온라인 강좌 수강신청 바로가기 <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="tl">
+      <div class="tl-item hot"><span class="lbl">수강 신청 기간 · 선착순 선발</span><span class="dt">12. 3.(목) 17:00<br>~ 12. 6.(일) 17:00</span><span class="ds">해당 시각 이전, 이후에 제출된 신청은 접수되지 않음</span></div>
+      <div class="tl-item"><span class="lbl">신청 대상</span><span class="dt">現 고1·고2</span><span class="ds">부천 관내 2026학년도 고등학교 1, 2학년 재학생 중 참여 희망 학생(2027학년도 기준 2, 3학년)</span></div>
+      <div class="tl-item"><span class="lbl">운영 기간</span><span class="dt">2027학년도 1학기</span><span class="ds">강좌별 잔여석 범위에서 선발하며, 잔여석이 없는 강좌는 대기자로 신청됨</span></div>
     </div>
     <div class="tel">
       <div class="telc"><span class="k">경기온라인공동교육과정 플랫폼 회원가입 문의 · 고객센터(기술)</span><a href="tel:070-4115-8025">☏ 070-4115-8025</a><span>09:00 ~ 18:00 (점심 12:00 ~ 13:00)</span></div>
